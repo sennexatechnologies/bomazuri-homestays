@@ -1,0 +1,18 @@
+{
+  "title": "BomaZuri Homestays | Private Accommodation in Tala, Kenya",
+  "language": "en-KE",
+  "description": "Explore private one- and two-bedroom self-catering stays in Tala, Machakos County, Kenya. Compare amenities and prepare a direct BomaZuri reservation enquiry.",
+  "icons": {
+    "icon": "/bomazuri-icon.png"
+  },
+  "openGraph": {
+    "image": "/images/tala-living-concept.webp"
+  },
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
